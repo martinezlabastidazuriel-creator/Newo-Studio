@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Newo Studio Tecno | Desarrollamos tu futuro digital</title>
+<meta name="description" content="Diseñamos y construimos sitios web automatizados de alta tecnología para talleres de reparación de electrónicos y celulares.">
+<link rel="icon" href="logo.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ HEADER / NAV ============ -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#inicio" class="brand">
+      <img src="logo.jpg" alt="Newo Studio Tecno" class="brand__logo">
+      <div class="brand__text">
+        <span class="brand__title">Newo <strong>Studio</strong> Tecno</span>
+        <span class="brand__tagline">&lt;/&gt; DESARROLLAMOS TU FUTURO DIGITAL</span>
+      </div>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#inicio" class="nav__link active">INICIO</a>
+      <a href="#servicios" class="nav__link">SERVICIOS</a>
+      <nav class="nav" id="nav">
+  <a href="#inicio" class="nav__link active">INICIO</a>
+  <a href="#servicios" class="nav__link">SERVICIOS</a>
+  <a href="#precios" class="nav__link">PRECIOS</a>
+  <a href="#ubicacion" class="nav__link">UBICACIÓN</a>
+  <a href="#contacto" class="nav__link">CONTACTO</a>
+</nav>
+      <a href="#ubicacion" class="nav__link">UBICACIÓN</a>
+      <a href="#contacto" class="nav__link">CONTACTO</a>
+    </nav>
+
+    <a href="#contacto" class="btn btn--primary header__cta">COTIZAR</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="hero__grid-bg"></div>
+  <div class="container hero__inner">
+    <p class="eyebrow"><span class="eyebrow__line"></span>&lt;/&gt; DESARROLLAMOS TU FUTURO DIGITAL<span class="eyebrow__line"></span></p>
+    <h1 class="hero__title">NEWO <span class="text-white">STUDIO</span> <span class="text-gradient">TECNO</span></h1>
+    <p class="hero__subtitle">TU TALLER, <strong class="text-blue">AUTOMATIZADO.</strong></p>
+
+    <div class="video-frame">
+      <!-- Esquinas del marco futurista -->
+      <span class="corner corner--tl"></span>
+      <span class="corner corner--tr"></span>
+      <span class="corner corner--bl"></span>
+      <span class="corner corner--br"></span>
+
+      <!-- Video con miniatura: el iframe de HeyGen solo se carga cuando el usuario da clic -->
+      <div class="video-frame__inner" id="avatarVideoWrap">
+        <button class="video-poster" id="videoPosterBtn" type="button" aria-label="Reproducir video de presentación">
+          <img
+            src="https://resource2.heygen.ai/video/20791e98df1d48528dfe292d6ec6ba78/vk5eqRxE7CcVCo7gRMZdusvymUwA8UjUJ/gif.gif"
+            alt="Presentación Newo Studio Tecno"
+            class="video-poster__img">
+          <span class="video-poster__play">
+            <svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICIOS ============ -->
+<!-- ============ SERVICIOS ============ -->
+<section class="section" id="servicios">
+  <div class="container">
+    <p class="eyebrow eyebrow--left">&lt;/&gt; SERVICIOS</p>
+    <h2 class="section__title">TECNOLOGÍA QUE <span class="text-gradient">TRABAJA POR TI</span></h2>
+
+    <div class="tabs">
+      <div class="tabs__nav" role="tablist">
+        <button class="tab-btn active" data-tab="tab1" role="tab" aria-selected="true">COTIZACIÓN INTELIGENTE</button>
+        <button class="tab-btn" data-tab="tab2" role="tab" aria-selected="false">RASTREADOR DE ÓRDENES</button>
+        <button class="tab-btn" data-tab="tab3" role="tab" aria-selected="false">UBICACIÓN DIGITAL ESTRATÉGICA</button>
+      </div>
+
+      <div class="tabs__content">
+
+        <div class="tab-pane active" id="tab1">
+          <div class="tab-pane__text">
+            <span class="tab-pane__icon">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+            </span>
+            <h3>Cotizador Inteligente</h3>
+            <p>Tu cliente describe el daño, el sistema calcula el costo al instante. Sin llamadas, sin esperas. Cotizaciones automáticas 24/7 directamente en tu sitio.</p>
+            <ul class="check-list">
+              <li>Formulario guiado por dispositivo</li>
+              <li>Precios en tiempo real</li>
+              <li>Envío automático al cliente</li>
+            </ul>
+          </div>
+          <div class="tab-pane__media">
+            <img src="images/cotizador-inteligente.jpg.png" alt="Cotizador Inteligente Newo Studio Tecno">
+          </div>
+        </div>
+
+        <div class="tab-pane" id="tab2">
+          <div class="tab-pane__text">
+            <span class="tab-pane__icon tab-pane__icon--green">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 22c1.1 0 2-.9 2-2h-4a2 2 0 0 0 2 2zm6-6.32V11c0-3.07-1.63-5.64-4.5-6.32V4a1.5 1.5 0 0 0-3 0v.68C7.63 5.36 6 7.92 6 11v4.68L4 17.68V19h16v-1.32z"/></svg>
+            </span>
+            <h3>Rastreador de Órdenes en Tiempo Real</h3>
+            <p>Se acabaron las llamadas de "¿ya está listo mi aparato?". Tu cliente entra a tu página, pone su número de orden y ve un semáforo en vivo con el estatus real de su equipo: Recibido, En diagnóstico, En reparación y Listo. Tú ganas horas de trabajo, tu cliente gana tranquilidad.</p>
+            <ul class="check-list">
+              <li>Semáforo visual con 4 estatus claros</li>
+              <li>Notificaciones automáticas de avance</li>
+              <li>Cero llamadas repetidas preguntando lo mismo</li>
+            </ul>
+          </div>
+          <div class="tab-pane__media">
+            <img src="images/rastreador-ordenes.jpg.png" alt="Rastreador de Órdenes en Tiempo Real Newo Studio Tecno">
+          </div>
+        </div>
+
+        <div class="tab-pane" id="tab3">
+          <div class="tab-pane__text">
+            <span class="tab-pane__icon">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            </span>
+            <h3>Ubicación Digital Estratégica</h3>
+            <p>Cuando alguien en tu colonia busca en Google "reparación de celulares cerca de mí", queremos que aparezcas tú primero, no tu competencia. Configuramos tu página para que Google te ubique como la opción más cercana y confiable de tu zona, sin que tengas que pagar publicidad cada mes.</p>
+            <ul class="check-list">
+              <li>Apareces primero en búsquedas de tu zona</li>
+              <li>Ficha de Google optimizada con mapa, horarios y reseñas</li>
+              <li>Más clientes nuevos sin gastar en anuncios</li>
+            </ul>
+          </div>
+          <div class="tab-pane__media">
+            </div>
+</section>
+
+<section class="section" id="precios">
+  <div class="container">
+    <p class="eyebrow eyebrow--left">&lt;/&gt; PAQUETES Y PRECIOS</p>
+    <h2 class="section__title">MÓDULOS QUE <span class="text-gradient">POTENCIAN TU TALLER</span></h2>
+
+    <div class="pricing-grid">
+
+      <div class="flip-card">
+        <div class="flip-card__inner">
+          <div class="flip-card__face flip-card__face--front">
+            <span class="flip-card__icon">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+            </span>
+            <h3 class="flip-card__title">Cotización Inteligente</h3>
+            <p class="flip-card__desc">Calculador automático de costos, activo las 24/7. Tu cliente describe el daño y recibe un precio al instante.</p>
+            <div class="flip-card__price">$1,800 <span>MXN</span></div>
+            <span class="flip-card__hint">Pasa el cursor para ver detalles</span>
+          </div>
+          <div class="flip-card__face flip-card__face--back">
+            <h4 class="flip-card__back-title">Incluye</h4>
+            <ul class="flip-card__list">
+              <li>Formulario guiado por tipo de dispositivo (línea blanca, cómputo, consolas, telefonía)</li>
+              <li>Base de datos de marcas y modelos</li>
+              <li>Algoritmo de estimación al instante</li>
+              <li>Diseño Mobile-First</li>
+            </ul>
+            <a href="#contacto" class="btn btn--primary btn--block">Integrar Módulo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card flip-card--featured">
+        <span class="flip-card__badge">MÁS VENDIDO</span>
+        <div class="flip-card__inner">
+          <div class="flip-card__face flip-card__face--front">
+            <span class="flip-card__icon flip-card__icon--green">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 22c1.1 0 2-.9 2-2h-4a2 2 0 0 0 2 2zm6-6.32V11c0-3.07-1.63-5.64-4.5-6.32V4a1.5 1.5 0 0 0-3 0v.68C7.63 5.36 6 7.92 6 11v4.68L4 17.68V19h16v-1.32z"/></svg>
+            </span>
+            <h3 class="flip-card__title">Rastreador de Órdenes</h3>
+            <p class="flip-card__desc">Elimina la saturación en atención al cliente. Un semáforo en vivo con el estatus real de cada equipo.</p>
+            <div class="flip-card__price">$2,900 <span>MXN</span></div>
+            <span class="flip-card__hint">Pasa el cursor para ver detalles</span>
+          </div>
+          <div class="flip-card__face flip-card__face--back">
+            <h4 class="flip-card__back-title">Incluye</h4>
+            <ul class="flip-card__list">
+              <li>Buscador interactivo mediante número de orden</li>
+              <li>Semáforo visual con 4 estatus en tiempo real: Recibido, En Diagnóstico, En Reparación, Listo para Entrega</li>
+              <li>Reducción de la ansiedad del cliente</li>
+              <li>Panel privado de administración rápida para el técnico</li>
+            </ul>
+            <a href="#contacto" class="btn btn--primary btn--block">Integrar Módulo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-card__inner">
+          <div class="flip-card__face flip-card__face--front">
+            <span class="flip-card__icon">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            </span>
+            <h3 class="flip-card__title">Ubicación Estratégica</h3>
+            <p class="flip-card__desc">Posicionamiento en buscadores para que domines los resultados de tu zona local.</p>
+            <div class="flip-card__price">$1,500 <span>MXN</span></div>
+            <span class="flip-card__hint">Pasa el cursor para ver detalles</span>
+          </div>
+          <div class="flip-card__face flip-card__face--back">
+            <h4 class="flip-card__back-title">Incluye</h4>
+            <ul class="flip-card__list">
+              <li>Arquitectura de código optimizada para SEO local</li>
+              <li>Integración avanzada con enlace directo a la API de Google Maps</li>
+              <li>Botón interactivo "Ver ubicación" con redirección nativa al mapa</li>
+              <li>Indexación prioritaria frente a competidores de la zona</li>
+            </ul>
+            <a href="#contacto" class="btn btn--primary btn--block">Integrar Módulo</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section class="section" id="ubicacion">
+            <img src="images/ubicacion-digital.jpg.png" alt="Ubicación Digital Estratégica Newo Studio Tecno">
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ============ UBICACIÓN ============ -->
+<section class="section section--alt" id="ubicacion">
+  <div class="container">
+    <p class="eyebrow eyebrow--left">&lt;/&gt; UBICACIÓN</p>
+    <h2 class="section__title">NOS ENCONTRAMOS EN <span class="text-gradient">POLANCO</span></h2>
+
+    <div class="location">
+      <div class="location__cards">
+        <div class="info-card">
+          <span class="info-card__label">DIRECCIÓN</span>
+          <p class="info-card__main">Polanco</p>
+          <p class="info-card__sub">Miguel Hidalgo<br>CDMX, México</p>
+        </div>
+
+        <div class="info-card">
+          <span class="info-card__label">COORDENADAS GPS</span>
+          <p class="info-card__coords">19.4326° N<br>99.1985° W</p>
+        </div>
+
+        <a href="https://www.google.com/maps/dir/?api=1&destination=19.4326,-99.1985" target="_blank" rel="noopener" class="btn btn--primary btn--block">
+          ABRIR EN GOOGLE MAPS
+        </a>
+      </div>
+
+      <div class="location__map">
+        <iframe
+          title="Ubicación Newo Studio Tecno - Polanco"
+          src="https://www.google.com/maps?q=Polanco,Miguel+Hidalgo,CDMX,Mexico&z=14&output=embed"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="section" id="contacto">
+  <div class="container container--narrow">
+    <p class="eyebrow eyebrow--center">&lt;/&gt; CONTACTO</p>
+    <h2 class="section__title section__title--center">INICIA TU <span class="text-gradient">PROYECTO</span></h2>
+    <p class="section__subtitle">Cuéntanos sobre tu taller y te contactamos en menos de 24 horas.</p>
+    
+    <div class="contact-info-banner">
+      <svg viewBox="0 0 24 24" class="contact-info-banner__icon"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg>
+      <div class="contact-info-banner__text">
+        <p class="contact-info-banner__label">¿Prefieres escribir directo?</p>
+        <a href="mailto:contacto.newotecno@gmail.com" class="contact-info-banner__email">contacto.newotecno@gmail.com</a>
+        <button type="button" class="copy-email-btn" data-email="contacto.newotecno@gmail.com">COPIAR CORREO</button>
+      </div>
+    </div>
+
+    <form class="form" id="contactForm">
+      <div class="form__row">
+        <div class="form__field">
+          <label for="nombre">NOMBRE COMPLETO</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+        <div class="form__field">
+          <label for="taller">NOMBRE DEL TALLER</label>
+          <input type="text" id="taller" name="taller" required>
+        </div>
+      </div>
+
+      <div class="form__field">
+        <label for="email">CORREO ELECTRÓNICO</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form__field">
+        <label for="mensaje">CUÉNTANOS SOBRE TU TALLER</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn--primary btn--block" id="formSubmitBtn">ENVIAR MENSAJE</button>
+      <p class="form__status" id="formStatus"></p>
+    </form>
+    
+    <div class="contact-footer-info">
+      <p class="contact-footer-info__title">¿No te funciona el formulario? Escríbenos directo:</p>
+      <a href="mailto:contacto.newotecno@gmail.com" class="contact-footer-info__link">contacto.newotecno@gmail.com</a>
+      <button type="button" class="copy-email-btn" data-email="contacto.newotecno@gmail.com">COPIAR CORREO</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REDES SOCIALES ============ -->
+<section class="section social">
+  <div class="container">
+    <div class="social__grid">
+      <a href="https://instagram.com/newostudio.tecno" target="_blank" rel="noopener" class="social-card">
+        <span class="corner corner--tl"></span><span class="corner corner--br"></span>
+        <span class="social-card__icon">
+          <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2c2.7 0 3 .01 4.1.06 1.1.05 1.85.23 2.5.48.68.27 1.26.62 1.83 1.19.57.57.92 1.15 1.19 1.83.25.65.43 1.4.48 2.5.05 1.1.06 1.4.06 4.1s-.01 3-.06 4.1c-.05 1.1-.23 1.85-.48 2.5a4.9 4.9 0 0 1-1.19 1.83 4.9 4.9 0 0 1-1.83 1.19c-.65.25-1.4.43-2.5.48-1.1.05-1.4.06-4.1.06s-3-.01-4.1-.06c-1.1-.05-1.85-.23-2.5-.48a4.9 4.9 0 0 1-1.83-1.19 4.9 4.9 0 0 1-1.19-1.83c-.25-.65-.43-1.4-.48-2.5C2.01 15 2 14.7 2 12s.01-3 .06-4.1c.05-1.1.23-1.85.48-2.5.27-.68.62-1.26 1.19-1.83A4.9 4.9 0 0 1 5.56 1.68c.65-.25 1.4-.43 2.5-.48C8.16 1.15 8.46 1.14 11.16 1.14zm0 1.8c-2.65 0-2.97.01-4.02.06-.98.05-1.5.2-1.86.34-.47.18-.8.4-1.15.75-.35.35-.57.68-.75 1.15-.14.36-.3.88-.34 1.86-.05 1.05-.06 1.37-.06 4.02s.01 2.97.06 4.02c.05.98.2 1.5.34 1.86.18.47.4.8.75 1.15.35.35.68.57 1.15.75.36.14.88.3 1.86.34 1.05.05 1.37.06 4.02.06s2.97-.01 4.02-.06c.98-.05 1.5-.2 1.86-.34.47-.18.8-.4 1.15-.75.35-.35.57-.68.75-1.15.14-.36.3-.88.34-1.86.05-1.05.06-1.37.06-4.02s-.01-2.97-.06-4.02c-.05-.98-.2-1.5-.34-1.86a3.1 3.1 0 0 0-.75-1.15 3.1 3.1 0 0 0-1.15-.75c-.36-.14-.88-.3-1.86-.34-1.05-.05-1.37-.06-4.02-.06zM12 6.87A5.13 5.13 0 1 1 6.87 12 5.13 5.13 0 0 1 12 6.87zm0 1.8A3.33 3.33 0 1 0 15.33 12 3.33 3.33 0 0 0 12 8.67zm5.34-2.02a1.2 1.2 0 1 1-1.2-1.2 1.2 1.2 0 0 1 1.2 1.2z"/></svg>
+        </span>
+        <span class="social-card__name">Instagram</span>
+        <span class="social-card__handle">@newostudio.tecno</span>
+        <span class="social-card__hint">Síguenos en Instagram</span>
+      </a>
+
+      <a href="https://www.tiktok.com/@newostudio.tecno" target="_blank" rel="noopener" class="social-card social-card--green">
+        <span class="corner corner--tl"></span><span class="corner corner--br"></span>
+        <span class="social-card__icon social-card__icon--green">
+          <svg viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 5.82a4.3 4.3 0 0 1-.3-1.6h-3.06v13.05a2.6 2.6 0 1 1-1.84-2.49v-3.15a5.75 5.75 0 1 0 4.9 5.69c0-.09 0-.18-.01-.27V9.1a7.35 7.35 0 0 0 4.3 1.38V7.42a4.3 4.3 0 0 1-3.99-1.6z"/></svg>
+        </span>
+        <span class="social-card__name">TikTok</span>
+        <span class="social-card__handle social-card__handle--green">@newostudio.tecno</span>
+        <span class="social-card__hint">Contenido en TikTok</span>
+      </a>
+
+      <a href="https://facebook.com/NewoStudioTecno" target="_blank" rel="noopener" class="social-card">
+        <span class="corner corner--tl"></span><span class="corner corner--br"></span>
+        <span class="social-card__icon">
+          <svg viewBox="0 0 24 24"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg>
+        </span>
+        <span class="social-card__name">Facebook</span>
+        <span class="social-card__handle">Newo Studio Tecno</span>
+        <span class="social-card__hint">Página de Facebook</span>
+      </a>
+    </div>
+
+    <a href="mailto:contacto.newotecno@gmail.com" class="email-pill">
+      <svg viewBox="0 0 24 24" class="email-pill__icon"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5z"/></svg>
+      contacto.newotecno@gmail.com
+    </a>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#inicio" class="brand">
+      <img src="logo.jpg" alt="Newo Studio Tecno" class="brand__logo">
+      <div class="brand__text">
+        <span class="brand__title">Newo <strong>Studio</strong> Tecno</span>
+        <span class="brand__tagline">&lt;/&gt; DESARROLLAMOS TU FUTURO DIGITAL</span>
+      </div>
+    </a>
+    <p class="footer__copy">© <span id="year"></span> Newo Studio Tecno. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Volver arriba">
+  <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 5l-7 7h4v7h6v-7h4z"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
